@@ -123,4 +123,8 @@ if (!require('fs').existsSync('uploads')) {
   require('fs').mkdirSync('uploads');
 }
 
+app.get('/', (req, res) => {
+  res.json({ message: 'сметанин гений Бог ' });
+});
+
 app.listen(PORT, () => console.log(`Сервер запущен на http://localhost:${PORT}`));
